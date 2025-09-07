@@ -1,4 +1,6 @@
-<<<<<<< HEAD
+目前的版本是一个概念验证版本，验证了多Agent协作解决算法学习的可行性
+下一步将集成上下文记忆和MCP协议
+
 ```
 cd moly
 cargo --release run
@@ -7,12 +9,3 @@ dora up
 dora build code_agent_creation_server_dataflow.yml
 dora start code_agent_creation_server_dataflow.yml
 ```
-=======
-# 欢迎参加第三届MoFA超级智能体Campathon
-
-该代码仓提供多个MoFA智能体Nodes和Flows。
-
-参赛者可以借鉴或者使用这些MoFA Nodes和Flows构建自己的MoFA智能体应用。
-
-关于MoFA, 请访问[官网](https://mofa.ai)或[GitHub代码仓](https://github.com/mofa-org/mofa).
->>>>>>> 58e0b7b (delete(logs): some add by mistake)

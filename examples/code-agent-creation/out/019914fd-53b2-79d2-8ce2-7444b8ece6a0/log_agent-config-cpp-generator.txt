@@ -1,0 +1,30 @@
+time :  21:49:35
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"minimum_towers_cubes"}
+{'code_name': 'minimum-towers-cubes'}
+time :  21:56:06
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"nim_game_stone_partition"}
+{'code_name': 'nim-game-stone-partition'}
+time :  22:03:43
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"nim_game_division_count"}
+{'code_name': 'nim-game-division-count'}
+time :  22:11:29
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"nim_game_partition_count"}
+{'code_name': 'nim-game-partition-count'}
+time :  22:16:46
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  22:16:50
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  22:16:53
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"problem_description"}
+{'code_name': 'problem-description'}
+time :  22:16:58
+llm_model_name ->  deepseek-chat

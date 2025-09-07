@@ -1,0 +1,102 @@
+# 关键词配置文件 - 用于快速分类用户输入
+# 调试相关的句式模式
+code-generator:
+  # 代码生成相关关键词
+  keywords:
+    - "生成"
+    - "generate"
+    - "创建"
+    - "create"
+    - "写"
+    - "write"
+    - "编写"
+    - "实现"
+    - "implement"
+    - "开发"
+    - "develop"
+    - "构建"
+    - "build"
+    - "制作"
+    - "make"
+    - "代码"
+    - "code"
+    - "程序"
+    - "program"
+    - "脚本"
+    - "script"
+    - "函数"
+    - "function"
+    - "类"
+    - "class"
+    - "模块"
+    - "module"
+    - "应用"
+    - "application"
+    - "app"
+    - "项目"
+    - "project"
+
+  # 代码生成相关的句式模式
+  patterns:
+    - ".*帮我.*写.*"
+    - ".*生成.*代码.*"
+    - ".*创建.*程序.*"
+    - ".*实现.*功能.*"
+    - ".*开发.*应用.*"
+    - ".*构建.*系统.*"
+
+qa:
+  # 问答相关关键词
+  keywords:
+    - "什么是"
+    - "what is"
+    - "解释"
+    - "explain"
+    - "说明"
+    - "介绍"
+    - "introduce"
+    - "描述"
+    - "describe"
+    - "告诉我"
+    - "tell me"
+    - "如何"
+    - "how to"
+    - "怎么"
+    - "为什么"
+    - "why"
+    - "原理"
+    - "principle"
+    - "概念"
+    - "concept"
+    - "定义"
+    - "definition"
+    - "区别"
+    - "difference"
+    - "比较"
+    - "compare"
+    - "优缺点"
+    - "pros and cons"
+    - "学习"
+    - "learn"
+    - "教程"
+    - "tutorial"
+    - "指南"
+    - "guide"
+
+  # 问答相关的句式模式
+  patterns:
+    - ".*什么是.*"
+    - ".*解释.*一下.*"
+    - ".*告诉我.*"
+    - ".*如何.*学习.*"
+    - ".*有什么.*区别.*"
+    - ".*比较.*和.*"
+
+# 默认分类（如果都不匹配）
+default_category: "qa"
+
+# 置信度阈值设置
+confidence_threshold:
+  keyword_match: 0.8 # 关键词匹配的置信度
+  pattern_match: 0.9 # 模式匹配的置信度
+  llm_fallback: 0.6 # LLM 分类的最低置信度

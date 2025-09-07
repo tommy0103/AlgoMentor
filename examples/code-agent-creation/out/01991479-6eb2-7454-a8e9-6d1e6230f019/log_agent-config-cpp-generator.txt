@@ -1,0 +1,18 @@
+time :  19:25:31
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"longest_increasing_subsequence"}
+{'code_name': 'longest-increasing-subsequence'}
+time :  19:27:51
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  19:27:58
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  19:28:02
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  19:28:06
+llm_model_name ->  deepseek-chat

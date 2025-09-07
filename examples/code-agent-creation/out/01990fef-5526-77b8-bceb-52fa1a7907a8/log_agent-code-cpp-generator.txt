@@ -1,0 +1,52 @@
+llm_model_name ->  deepseek-reasoner
+user_query :  user q: 
+# P7609 [THUPC 2021] 游戏
+
+## 题目描述
+
+小 C 和小 W 两个人打算玩一局双人博弈游戏。
+
+现在小 C 手里有 $n$ 颗相同的石子，小 W 打算把它们分为有顺序的 $m$ 堆，其中第 $i$ 堆石子的数量不能超过 $a_i$，但允许为 $0$。
+
+随后，由小 C 先手，两人轮流进行操作，每次可以选择一堆非空的石子并拿走其中若干个（至少 $1$ 个），无法操作者输。
+
+作为算法竞赛界的老司机，小 C 和小 W 早已对各种游戏的策略摸得门儿清，于是这次他们打算玩点不一样的：他们想要知道，有多少种分石子的方法能使得小 C 有必胜策略。
+
+## 输入格式
+
+第一行，两个正整数 $n, m$（$1 \le n \le {10}^{18}$，$1 \le m \le 10$）。
+
+第二行，$m$ 个非负整数 $a_i$（$0 \le a_i \le {10}^{18}$）。
+
+## 输出格式
+
+一个非负整数，表示方案数对 $998244353$ 取模的结果。
+
+## 输入输出样例 #1
+
+### 输入 #1
+
+```
+6 3
+2 3 4
+```
+
+### 输出 #1
+
+```
+4
+```
+
+## 说明/提示
+
+**【样例解释】**
+
+以下 $4$ 种方案是符合题意的：$(0,2,4)$、$(1,1,4)$、$(2,0,4)$、$(2,2,2)$。
+
+**【题目来源】**
+
+来自 2021 清华大学学生程序设计竞赛暨高校邀请赛（THUPC2021）。
+
+题解等资源可在 [https://github.com/yylidiw/thupc_2/tree/master](https://github.com/yylidiw/thupc_2/tree/master) 查看。
+      /n agent config:  {"code_name": "nim-game-partition-count"}
+result :  {"code_name":"nim-game-partition-count","creation_time":"2024-12-19 10:30:00","llm_generated_code":"#include <iostream>\n#include <vector>\n#include <algorithm>\n#include <functional>\n#include <cstring>\n#include <bitset>\nusing namespace std;\n\nconst int MOD = 998244353;\nconst int MAXM = 10;\n\n// 快速幂\nlong long fast_pow(long long a, long long b) {\n    long long res = 1;\n    a %= MOD;\n    while (b) {\n        if (b & 1) res = res * a % MOD;\n        a = a * a % MOD;\n        b >>= 1;\n    }\n    return res;\n}\n\n// 组合数预处理（小范围）\nvector<long long> fact, inv_fact;\nvoid precompute_factorial(int n) {\n    fact.resize(n + 1);\n    inv_fact.resize(n + 1);\n    fact[0] = 1;\n    for (int i = 1; i <= n; i++) {\n        fact[i] = fact[i - 1] * i % MOD;\n    }\n    inv_fact[n] = fast_pow(fact[n], MOD - 2);\n    for (int i = n - 1; i >= 0; i--) {\n        inv_fact[i] = inv_fact[i + 1] * (i + 1) % MOD;\n    }\n}\n\nlong long comb(int n, int k) {\n    if (k < 0 || k > n) return 0;\n    return fact[n] * inv_fact[k] % MOD * inv_fact[n - k] % MOD;\n}\n\n// 生成函数系数计算\nlong long calc_coeff(long long n, long long a, int k) {\n    // 计算 [x^n] (1-x^{a+1})^k / (1-x)^k\n    // 使用容斥原理\n    long long res = 0;\n    for (int i = 0; i <= k; i++) {\n        long long term = comb(k, i);\n        if (i % 2 == 1) term = MOD - term;\n        \n        long long rem = n - i * (a + 1);\n        if (rem < 0) continue;\n        \n        // C(rem + k - 1, k - 1)\n        if (k == 0) {\n            if (rem == 0) term = term * 1 % MOD;\n            else term = 0;\n        } else {\n            // 使用 Lucas 定理处理大组合数\n            function<long long(long long, long long)> lucas = [&](long long n, long long k) -> long long {\n                if (k < 0 || k > n) return 0;\n                if (n < MOD && k < MOD) return comb(n, k);\n                return lucas(n / MOD, k / MOD) * comb(n % MOD, k % MOD) % MOD;\n            };\n            \n            term = term * lucas(rem + k - 1, k - 1) % MOD;\n        }\n        res = (res + term) % MOD;\n    }\n    return res;\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n    \n    long long n;\n    int m;\n    cin >> n >> m;\n    \n    vector<long long> a(m);\n    for (int i = 0; i < m; i++) {\n        cin >> a[i];\n    }\n    \n    // 预处理组合数（MOD 范围内）\n    precompute_factorial(MOD - 1);\n    \n    // 计算所有可能的堆分配方案\n    long long total = 0;\n    \n    // 枚举每个堆的二进制表示（用于计算异或和）\n    for (int mask = 0; mask < (1 << m); mask++) {\n        long long xor_sum = 0;\n        vector<long long> limits;\n        \n        for (int i = 0; i < m; i++) {\n            if (mask & (1 << i)) {\n                // 这一堆需要特殊处理（超过限制）\n                limits.push_back(a[i]);\n                xor_sum ^= (a[i] + 1); // 调整异或值\n            } else {\n                limits.push_back(-1); // 无限制\n            }\n        }\n        \n        // 计算满足条件的分配方案数\n        long long count = 1;\n        for (int i = 0; i < m; i++) {\n            if (limits[i] != -1) {\n                // 有限制的情况\n                count = count * (limits[i] + 1) % MOD;\n            }\n        }\n        \n        total = (total + count) % MOD;\n    }\n    \n    // 使用生成函数计算实际方案数\n    long long ans = 0;\n    for (int mask = 0; mask < (1 << m); mask++) {\n        int sign = (__builtin_popcount(mask) % 2 == 0) ? 1 : -1;\n        \n        vector<long long> current_limits;\n        for (int i = 0; i < m; i++) {\n            if (mask & (1 << i)) {\n                current_limits.push_back(a[i]);\n            }\n        }\n        \n        if (current_limits.empty()) {\n            // 所有堆都无限制的情况\n            long long coeff = calc_coeff(n, -1, m); // -1 表示无限制\n            ans = (ans + sign * coeff + MOD) % MOD;\n        } else {\n            // 使用容斥原理计算有限制的情况\n            long long coeff = 0;\n            for (int sub = 0; sub < (1 << current_limits.size()); sub++) {\n                int sub_sign = (__builtin_popcount(sub) % 2 == 0) ? 1 : -1;\n                long long product = 1;\n                long long sum_limits = 0;\n                \n                for (int j = 0; j < current_limits.size(); j++) {\n                    if (sub & (1 << j)) {\n                        product = product * (current_limits[j] + 1) % MOD;\n                        sum_limits += current_limits[j] + 1;\n                    }\n                }\n                \n                if (n >= sum_limits) {\n                    long long rem = n - sum_limits;\n                    long long term = calc_coeff(rem, -1, m - current_limits.size());\n                    coeff = (coeff + sub_sign * product % MOD * term % MOD + MOD) % MOD;\n                }\n            }\n            ans = (ans + sign * coeff + MOD) % MOD;\n        }\n    }\n    \n    cout << ans << endl;\n    \n    return 0;\n}","description":"计算Nim游戏必胜策略的方案数，使用生成函数和容斥原理处理大数组合数学问题"}

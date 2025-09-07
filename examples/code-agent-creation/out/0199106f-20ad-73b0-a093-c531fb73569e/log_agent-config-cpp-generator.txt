@@ -1,0 +1,18 @@
+time :  00:35:49
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"decode_string"}
+{'code_name': 'decode-string'}
+time :  00:36:08
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  00:36:17
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  00:36:20
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  00:36:24
+llm_model_name ->  deepseek-chat

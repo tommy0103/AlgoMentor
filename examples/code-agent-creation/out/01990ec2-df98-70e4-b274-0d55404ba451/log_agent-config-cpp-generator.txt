@@ -1,0 +1,30 @@
+time :  16:48:01
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"longest_increasing_subsequence"}
+{'code_name': 'longest-increasing-subsequence'}
+time :  16:52:38
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"longest_increasing_subsequence"}
+{'code_name': 'longest-increasing-subsequence'}
+time :  16:59:49
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"Longest Increasing Subsequence (LIS) in C++"}
+{'code_name': 'Longest-Increasing-Subsequence-(LIS)-in-C++'}
+time :  17:04:39
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"longest_increasing_subsequence_cpp"}
+{'code_name': 'longest-increasing-subsequence-cpp'}
+time :  17:10:22
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"ProjectIdentifierGenerationProtocol"}
+{'code_name': 'ProjectIdentifierGenerationProtocol'}
+time :  17:10:27
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"ProjectIdentifierGenerationProtocol"}
+{'code_name': 'ProjectIdentifierGenerationProtocol'}
+time :  17:10:32
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"ProjectIdentifierGenerationProtocol"}
+{'code_name': 'ProjectIdentifierGenerationProtocol'}
+time :  17:10:36
+llm_model_name ->  deepseek-chat

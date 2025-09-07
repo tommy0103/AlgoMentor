@@ -1,0 +1,249 @@
+INFO:     Started server process [585625]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8005 (Press CTRL+C to quit)
+ERROR:    Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/routing.py", line 699, in lifespan
+    await receive()
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/uvicorn/lifespan/on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/queues.py", line 158, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+_GatheringFuture exception was never retrieved
+future: <_GatheringFuture finished exception=CancelledError()>
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+    await self._serve(sockets)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/uvicorn/server.py", line 87, in _serve
+    await self.main_loop()
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/uvicorn/server.py", line 228, in main_loop
+    await asyncio.sleep(0.1)
+  File "/usr/lib/python3.12/asyncio/tasks.py", line 665, in sleep
+    return await future
+           ^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+INFO:     127.0.0.1:59761 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-09-07 01:58:07       received streaming data: [
+  "# P3805 【模板】manacher
+
+## 题目描述
+
+给出一个只由小写英文字符 $\texttt a,\texttt b,\texttt c,\ldots\texttt y,\texttt z$ 组成的字符串 $S$ ,求 $S$ 中最长回文串的长度 。
+
+字符串长度为 $n$。
+
+## 输入格式
+
+一行小写英文字符 $\texttt a,\texttt b,\texttt c,\cdots,\texttt y,\texttt z$ 组成的字符串 $S$。
+
+## 输出格式
+
+一个整数表示答案。
+
+## 输入输出样例 #1
+
+### 输入 #1
+
+```
+aaa
+```
+
+### 输出 #1
+
+```
+3
+```
+
+## 说明/提示
+
+$1\le n\le 1.1\times 10^7$。"
+]
+流式发送完毕
+INFO:     127.0.0.1:56809 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-09-07 02:01:42       received streaming data: [
+  "# P6760 [THUPC 2019] 大碗宽面
+
+## 题目描述
+
+Yazid 喜欢吃大碗宽面。现有 $m$ 碗宽面，其中第 $i$ 碗宽面（$1 \le i \le m$）共包含 $n_i$ 根面条，它们的宽度分别为 $A_{i,1},A_{i,2},\cdots,A_{i,n}$。
+
+记 $f(u,v)$ 表示若混合第 $u$ 碗宽面和第 $v$ 碗宽面，将得到的超大碗宽面的第 $\left\lfloor\dfrac{n_u +n_v +1}{2}\right\rfloor$ 小的面条宽度（$\lfloor x \rfloor$ 表示不超过 $x$ 的最大整数）。
+
+Yazid 想求出所有 $f(u,v)$，但为了节省你的输出时间，你只需要对所有 $1 \le u \le m$ 求出：
+
+- $R(u)=\mathop{\rm xor}\limits_{v=1}^{m} {(f(u,v)+u+v)}$（$\rm xor$ 指异或运算，在 C++ 语言中对应 `^` 运算符）。
+
+## 输入格式
+
+第一行一个正整数 $m$，表示宽面碗数。
+
+接下来 $m$ 行，每行若干个用单个空格隔开的整数描述一碗宽面：这部分的第 $i$ 行的第一个正整数为 $n_i$，表示第 $i$ 碗宽面包含的面条数；接下来 $n_i$ 个非负整数 $A_{i,j}$ 描述各面条的宽度。
+
+## 输出格式
+
+输出 $n$ 行，每行一个整数，其中第 $i$ 行的整数为 $R(i)$。
+
+## 输入输出样例 #1
+
+### 输入 #1
+
+```
+3
+3 1 2 3
+3 3 4 5
+2 4 2
+```
+
+### 输出 #1
+
+```
+4
+7
+7
+```
+
+## 说明/提示
+
+#### 样例说明
+
+对于样例 $1$：
+
+- $\def\x{\operatorname{xor}} R(1) = {(f(1,1)+2)}\x{(f(1,2)+3)}\x{(f(1,3)+4)} = 4\x6\x6 = 4$
+- $\def\x{\operatorname{xor}} R(2) = {(f(2,1)+3)}\x{(f(2,2)+4)}\x{(f(2,3)+5)} = 6\x8\x9 = 7$
+- $\def\x{\operatorname{xor}} R(3) = {(f(3,1)+4)}\x{(f(3,2)+5)}\x{(f(3,3)+6)} = 6\x9\x8 = 7$
+
+#### 数据规模与约定
+
+对于 $100\%$ 的数据，$m \le 10^4$，$n_i \le 500$，$0 \le A_{i,j} \le 10^9$。
+
+#### 说明
+
+来自 THUPC（THU Programming Contest，清华大学程序设计竞赛）2019。
+
+题解等资源可在 https://github.com/wangyurzee7/THUPC2019 查看。"
+]
+流式发送完毕
+INFO:     127.0.0.1:59627 - "GET /v1/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59629 - "GET /v1/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59756 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-09-07 02:11:52       received streaming data: [
+  "# P6760 [THUPC 2019] 大碗宽面
+
+## 题目描述
+
+Yazid 喜欢吃大碗宽面。现有 $m$ 碗宽面，其中第 $i$ 碗宽面（$1 \le i \le m$）共包含 $n_i$ 根面条，它们的宽度分别为 $A_{i,1},A_{i,2},\cdots,A_{i,n}$。
+
+记 $f(u,v)$ 表示若混合第 $u$ 碗宽面和第 $v$ 碗宽面，将得到的超大碗宽面的第 $\left\lfloor\dfrac{n_u +n_v +1}{2}\right\rfloor$ 小的面条宽度（$\lfloor x \rfloor$ 表示不超过 $x$ 的最大整数）。
+
+Yazid 想求出所有 $f(u,v)$，但为了节省你的输出时间，你只需要对所有 $1 \le u \le m$ 求出：
+
+- $R(u)=\mathop{\rm xor}\limits_{v=1}^{m} {(f(u,v)+u+v)}$（$\rm xor$ 指异或运算，在 C++ 语言中对应 `^` 运算符）。
+
+## 输入格式
+
+第一行一个正整数 $m$，表示宽面碗数。
+
+接下来 $m$ 行，每行若干个用单个空格隔开的整数描述一碗宽面：这部分的第 $i$ 行的第一个正整数为 $n_i$，表示第 $i$ 碗宽面包含的面条数；接下来 $n_i$ 个非负整数 $A_{i,j}$ 描述各面条的宽度。
+
+## 输出格式
+
+输出 $n$ 行，每行一个整数，其中第 $i$ 行的整数为 $R(i)$。
+
+## 输入输出样例 #1
+
+### 输入 #1
+
+```
+3
+3 1 2 3
+3 3 4 5
+2 4 2
+```
+
+### 输出 #1
+
+```
+4
+7
+7
+```
+
+## 说明/提示
+
+#### 样例说明
+
+对于样例 $1$：
+
+- $\def\x{\operatorname{xor}} R(1) = {(f(1,1)+2)}\x{(f(1,2)+3)}\x{(f(1,3)+4)} = 4\x6\x6 = 4$
+- $\def\x{\operatorname{xor}} R(2) = {(f(2,1)+3)}\x{(f(2,2)+4)}\x{(f(2,3)+5)} = 6\x8\x9 = 7$
+- $\def\x{\operatorname{xor}} R(3) = {(f(3,1)+4)}\x{(f(3,2)+5)}\x{(f(3,3)+6)} = 6\x9\x8 = 7$
+
+#### 数据规模与约定
+
+对于 $100\%$ 的数据，$m \le 10^4$，$n_i \le 500$，$0 \le A_{i,j} \le 10^9$。
+
+#### 说明
+
+来自 THUPC（THU Programming Contest，清华大学程序设计竞赛）2019。
+
+题解等资源可在 https://github.com/wangyurzee7/THUPC2019 查看。"
+]
+流式发送完毕
+INFO:     127.0.0.1:49815 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-09-07 02:15:34       received streaming data: [
+  "# P1005 [NOIP 2007 提高组] 矩阵取数游戏
+
+## 题目描述
+
+帅帅经常跟同学玩一个矩阵取数游戏：对于一个给定的 $n \times m$ 的矩阵，矩阵中的每个元素 $a_{i,j}$ 均为非负整数。游戏规则如下：
+
+1. 每次取数时须从每行各取走一个元素，共 $n$ 个。经过 $m$ 次后取完矩阵内所有元素；
+2. 每次取走的各个元素只能是该元素所在行的行首或行尾；
+3. 每次取数都有一个得分值，为每行取数的得分之和，每行取数的得分 = 被取走的元素值 $\times 2^i$，其中 $i$ 表示第 $i$ 次取数（从 $1$ 开始编号）；
+4. 游戏结束总得分为 $m$ 次取数得分之和。
+
+帅帅想请你帮忙写一个程序，对于任意矩阵，可以求出取数后的最大得分。
+
+## 输入格式
+
+输入文件包括 $n+1$ 行：
+
+第一行为两个用空格隔开的整数 $n$ 和 $m$。
+
+第 $2\sim n+1$ 行为 $n \times m$ 矩阵，其中每行有 $m$ 个用单个空格隔开的非负整数。
+
+## 输出格式
+
+输出文件仅包含 $1$ 行，为一个整数，即输入矩阵取数后的最大得分。
+
+## 输入输出样例 #1
+
+### 输入 #1
+
+```
+2 3
+1 2 3
+3 4 2
+```
+
+### 输出 #1
+
+```
+82
+```
+
+## 说明/提示
+
+**【数据范围】**
+
+对于 $60\%$ 的数据，满足 $1\le n,m\le 30$，答案不超过 $10^{16}$。  
+对于 $100\%$ 的数据，满足 $1\le n,m\le 80$，$0\le a_{i,j}\le1000$。
+
+**【题目来源】**
+
+NOIP 2007 提高第三题。"
+]
+流式发送完毕

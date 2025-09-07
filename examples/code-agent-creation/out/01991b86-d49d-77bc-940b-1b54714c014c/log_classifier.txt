@@ -1,0 +1,2750 @@
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+llm_model_name ->  deepseek-chat
+INFO:httpx:HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+INFO:agent_chat_classifier.main:[2025-09-06 04:17:40] Classified: 'I want to ask about how to deal with the stick...' -> qa (confidence: 0.80, method: llm_analysis)
+user_query: I want to ask about how to deal with the stick
+classification_result: {'original_message': 'I want to ask about how to deal with the stick', 'category': 'qa', 'confidence': 0.8, 'method': 'llm_analysis', 'timestamp': '2025-09-06 04:17:40'}
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'NoneType' object has no attribute 'values'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 211, in run
+    receive_data = agent.receive_parameters(['query'])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 165, in receive_parameters
+    is_parameter_data_status = all(value is not None for value in parameter_data.values())
+                                                                  ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'values'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: 'metadata'
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+Error occurred: 'metadata'
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'metadata'
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 227, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)

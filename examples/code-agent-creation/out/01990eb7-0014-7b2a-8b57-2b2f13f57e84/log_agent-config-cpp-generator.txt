@@ -1,0 +1,16 @@
+time :  16:35:02
+llm_model_name ->  deepseek-chat
+config_result :  {"agent_name":"LongestIncreasingSubsequence","module_name":"lis_solver"}
+llm_model_name ->  deepseek-chat
+agent_result:  {"env_config":null,"yml_config":null}
+{'env_config': None, 'yml_config': None}
+result :  {'env_config': None, 'yml_config': None, 'code_name': 'LongestIncreasingSubsequence'}
+time :  16:46:58
+llm_model_name ->  deepseek-chat
+config_result :  {"agent_name":"PDFProcessor","module_name":"pdf_processor"}
+llm_model_name ->  deepseek-chat
+agent_result:  {"env_config":null,"yml_config":null}
+{'env_config': None, 'yml_config': None}
+result :  {'env_config': None, 'yml_config': None, 'code_name': 'PDFProcessor'}
+time :  16:47:15
+llm_model_name ->  deepseek-chat

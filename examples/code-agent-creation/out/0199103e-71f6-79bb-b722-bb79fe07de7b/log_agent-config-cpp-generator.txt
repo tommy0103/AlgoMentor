@@ -1,0 +1,86 @@
+time :  23:42:34
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"problem_description"}
+{'code_name': 'problem-description'}
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 68, in run
+    agent.send_output(agent_output_name='config_generator_result', agent_result=config_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+time :  23:42:37
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 68, in run
+    agent.send_output(agent_output_name='config_generator_result', agent_result=config_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+time :  23:42:41
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 68, in run
+    agent.send_output(agent_output_name='config_generator_result', agent_result=config_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+time :  23:42:44
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 68, in run
+    agent.send_output(agent_output_name='config_generator_result', agent_result=config_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+time :  23:42:48
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 68, in run
+    agent.send_output(agent_output_name='config_generator_result', agent_result=config_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+time :  23:42:54
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 68, in run
+    agent.send_output(agent_output_name='config_generator_result', agent_result=config_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+time :  23:42:58
+llm_model_name ->  deepseek-chat

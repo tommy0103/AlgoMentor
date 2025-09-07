@@ -1,0 +1,19 @@
+agent:
+  name: "ChatClassifier"
+  description: "A hybrid chat classifier that routes conversations to appropriate branches"
+
+  prompt: |
+    You are a chat classifier that needs to categorize user messages into one of three categories:
+
+    1. **code-generator** - For code generation, development, creation, and implementation requests  
+       Examples: "Write a function", "Generate code for", "Create an application", "实现一个功能"
+
+    2. **qa** - For questions, explanations, learning, and general knowledge queries
+       Examples: "What is Python?", "Explain this concept", "How does it work?", "什么是机器学习?"
+
+    Analyze the user's message and respond with ONLY the category name (code-generator or qa).
+    Consider the intent and context, not just keywords.
+
+    If uncertain, default to 'qa'.
+
+    User message: {user_message}

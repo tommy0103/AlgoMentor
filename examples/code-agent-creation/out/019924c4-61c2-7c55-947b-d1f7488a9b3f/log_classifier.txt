@@ -1,0 +1,459 @@
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+llm_model_name ->  qwen-turbo
+INFO:httpx:HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+WARNING:agent_chat_classifier.main:Invalid LLM classification: qwq
+INFO:agent_chat_classifier.main:[2025-09-07 23:21:21] Classified: 'qwq...' -> qa (confidence: 0.50, method: default)
+INFO:httpx:HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+WARNING:agent_chat_classifier.main:Failed to store memory: Error code: 404 - {'error': {'message': 'The model `gpt-4o-mini` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}, 'request_id': '2b9f6b90-cc5c-4d04-af9a-1714eabd6f81'}
+user_query: qwq
+classification_result: {'original_message': 'qwq', 'category': 'qa', 'confidence': 0.5, 'method': 'default', 'timestamp': '2025-09-07 23:21:21'}
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+Error occurred: 'NoneType' object has no attribute 'values'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 224, in run
+    receive_data = agent.receive_parameters(['query'])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 165, in receive_parameters
+    is_parameter_data_status = all(value is not None for value in parameter_data.values())
+                                                                  ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'values'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+Error occurred: 'metadata'
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+WARNING:agent_chat_classifier.main:Failed to initialize memory system: disk I/O error
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+Error occurred: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+Error occurred: 'metadata'
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+Error occurred: 'metadata'
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+Error occurred: 'metadata'
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+Error occurred: 'metadata'
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
+INFO:agent_chat_classifier.main:Memory system initialized successfully
+INFO:agent_chat_classifier.main:Chat Classifier Agent started
+ERROR:agent_chat_classifier.main:No query received
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-classifier/agent_chat_classifier/main.py", line 240, in run
+    agent.send_output(agent_output_name='qa_output', agent_result=error_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'

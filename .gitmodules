@@ -1,0 +1,3 @@
+[submodule "moly"]
+	path = moly
+	url = https://github.com/moxin-org/moly.git

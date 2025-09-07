@@ -1,0 +1,34 @@
+time :  01:37:08
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"segment_tree_range_multiply_add_sum"}
+{'code_name': 'segment-tree-range-multiply-add-sum'}
+time :  01:40:01
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"segment_tree_multiply_add_sum"}
+{'code_name': 'segment-tree-multiply-add-sum'}
+time :  01:42:38
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"say_something"}
+{'code_name': 'say-something'}
+time :  01:46:34
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"segment_tree_with_lazy_propagation"}
+{'code_name': 'segment-tree-with-lazy-propagation'}
+time :  01:58:48
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  01:58:51
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  01:58:55
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  01:59:00
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  01:59:03
+llm_model_name ->  deepseek-chat

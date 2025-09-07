@@ -1,0 +1,55 @@
+# Memory configuration for LLM components
+# memory:
+#   provider: "mem0"
+#   config:
+#     # Graph-based memory configuration
+#     graph:
+#       enabled: true
+#       provider: "neo4j"
+
+#     # Vector database configuration
+#     vector:
+#       provider: "qdrant"
+#       config:
+#         collection_name: "mofa_memory"
+#         embedding_model_dims: 1536
+
+#     # LLM configuration for memory operations
+#     llm:
+#       provider: "deepseek"
+#       config:
+#         model: "deepseek-chat"
+#         temperature: 0.1
+#         max_tokens: 1000
+
+# # Memory operation settings
+# settings:
+#   user_id_env: "MEMORY_ID"
+#   default_user_id: "mofa-memory-user"
+#   search_limit: 5
+#   search_threshold: 0.7
+
+system:
+  proxy: null
+
+agent:
+  llm:
+    provider: openai
+    config:
+      model: "qwen-turbo"
+      max_tokens: 3200
+      api_key: "${LLM_API_KEY}"
+      base_url: "${OPENAI_BASE_URL}"
+
+  vector_store:
+    provider: chroma
+    config:
+      collection_name: "mofa-memory"
+      path: "./db/shared_memory"
+
+  embedder:
+    provider: openai
+    config:
+      model: "text-embedding-v4"
+
+  user_id: "mofa"

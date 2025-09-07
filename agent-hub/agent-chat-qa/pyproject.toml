@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "agent-chat-qa"
+version = "0.1.1"
+authors = [
+    "Asatsuki Mio",
+]
+description = "A simple agent-chat-qa template"
+license = "MIT License"
+readme = "README.md"
+packages = [{ include = "agent_chat_qa" }]
+
+[tool.poetry.dependencies]
+pyarrow = ">= 5.0.0"
+openai = "*"
+python-dotenv = "*"
+mem0ai = "*"
+pyyaml = "*"
+
+[tool.poetry.scripts]
+agent-chat-qa = "agent_chat_qa.main:main"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"
+

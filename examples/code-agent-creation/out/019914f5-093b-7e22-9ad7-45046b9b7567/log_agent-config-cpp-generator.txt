@@ -1,0 +1,30 @@
+time :  21:40:29
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"minimum_towers_cubes"}
+{'code_name': 'minimum-towers-cubes'}
+time :  21:43:23
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"minimum_towers_cubes"}
+{'code_name': 'minimum-towers-cubes'}
+time :  21:45:10
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"minimum_towers_cubes"}
+{'code_name': 'minimum-towers-cubes'}
+time :  21:46:35
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  21:46:39
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  21:46:43
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  21:46:46
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  21:46:50
+llm_model_name ->  deepseek-chat

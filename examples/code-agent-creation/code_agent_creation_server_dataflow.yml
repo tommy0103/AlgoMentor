@@ -1,0 +1,91 @@
+nodes:
+  - id: dora-openai-server
+    build: pip install -e ../../node-hub/dora-openai-server
+    path: dora-openai-server
+    outputs:
+      - v1/chat/completions
+    inputs:
+      v1/chat/completions: dispatcher/dispatcher_result
+
+  - id: classifier
+    build: pip install -e ../../agent-hub/agent-chat-classifier
+    path: agent-chat-classifier
+    outputs:
+      - intent_node
+    inputs:
+      query: dora-openai-server/v1/chat/completions
+
+  # - id: agent-config-cpp-generator
+  #   build: pip install -e ../../agent-hub/agent-config-cpp-generator
+  #   path: agent-config-cpp-generator
+  #   outputs:
+  #     - config_generator_result
+  #   inputs:
+  #     query: dora-openai-server/v1/chat/completions
+  #   env:
+  #     IS_DATAFLOW_END: false
+  - id: agent-chat-qa
+    build: pip install -e ../../agent-hub/agent-chat-qa
+    path: agent-chat-qa
+    outputs:
+      - qa_result
+    inputs:
+      query: dora-openai-server/v1/chat/completions
+      intent_node: classifier/intent_node
+
+  - id: agent-sample-generator
+    build: pip install -e ../../agent-hub/agent-sample-generator
+    path: agent-sample-generator
+    outputs:
+      - sample_generator_result
+    inputs:
+      query: dora-openai-server/v1/chat/completions
+      intent_node: classifier/intent_node
+      # agent_config: agent-config-cpp-generator/config_generator_result
+    env:
+      IS_DATAFLOW_END: false
+
+  - id: agent-code-cpp-generator
+    build: pip install -e ../../agent-hub/agent-code-cpp-generator
+    path: agent-code-cpp-generator
+    outputs:
+      - code_generator_result
+    inputs:
+      query: dora-openai-server/v1/chat/completions
+      # agent_config: agent-config-cpp-generator/config_generator_result
+      agent_sample: agent-sample-generator/sample_generator_result
+
+    env:
+      IS_DATAFLOW_END: false
+
+  - id: agent-code-run
+    build: pip install -e ../../agent-hub/agent-code-run
+    path: agent-code-run
+    outputs:
+      - run_result
+    inputs:
+      query: dora-openai-server/v1/chat/completions
+      code_generator_result: agent-code-cpp-generator/code_generator_result
+    env:
+      IS_DATAFLOW_END: true
+
+  - id: dispatcher
+    build: pip install -e ../../agent-hub/agent-chat-dispatcher
+    path: agent-chat-dispatcher
+    outputs:
+      - dispatcher_result
+    inputs:
+      run_result: agent-code-run/run_result
+      qa_result: agent-chat-qa/qa_result
+
+  # - id: agent-dependency-generator
+  #   build: pip install -e ../../agent-hub/agent-dependency-generator
+  #   path: agent-dependency-generator
+  #   outputs:
+  #     - dependency_generator_result
+  #   inputs:
+  #     query: dora-openai-server/v1/chat/completions
+  #     agent_config: agent-config-generator/config_generator_result
+  #     agent_code: agent-code-generator/code_generator_result
+  #   env:
+  #     IS_DATAFLOW_END: true

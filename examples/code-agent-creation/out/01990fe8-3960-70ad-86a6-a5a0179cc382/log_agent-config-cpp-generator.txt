@@ -1,0 +1,125 @@
+time :  22:08:24
+llm_model_name ->  deepseek-v3.1
+Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-2bb51f71-42e7-9f55-90a0-2d0ae8f4d321', 'request_id': '2bb51f71-42e7-9f55-90a0-2d0ae8f4d321'}
+Error Messagens ->  [{'role': 'system', 'content': 'C++ 算法文件命名生成器\n任务目标\n根据算法题目描述，生成一个简洁明了的 C++ 文件名。\n命名规则\n- 格式: `problem_description`\n- 字符: 仅使用小写字母、数字和下划线\n- 长度: 10-25 个字符\n- 语义: 能直观反映题目核心内容\n转换示例\n```\n题目: "两数之和" → two_sum.cpp\n题目: "最长公共子序列" → longest_common_subsequence \n题目: "二叉树的最大深度" → binary_tree_max_depth\n题目: "反转链表" → reverse_linked_list\n题目: "合并两个有序数组" → merge_sorted_arrays\n```\n处理原则\n1. 直接使用题目名称（如果用户有给出的话）\n2. 提取题目中的关键名词\n3. 移除冠词和介词（的、和、在等）\n4. 将中文/英文转为英文小写\n5. 用下划线连接单词\n6. 保持文件名简洁易懂\n输出格式\n直接返回文件名字符串，例如：`two_sum`\n输出要求\n必须严格按照以下 JSON 格式返回结果，不得包含任何其他内容：\n\n```json\n{\n  "code_name": "生成的文件名"\n}\n```\n\n格式约束\n- 输出必须是有效的 JSON 格式\n- 只能包含一个字段：`code_name`\n- 不得添加任何解释、注释或额外内容\n- 不得使用 markdown 代码块包装\n\n错误示例\n- 包含解释文字\n- 使用 markdown 格式\n- 添加多余字段\n- JSON 格式错误\n'}, {'role': 'user', 'content': '\n# P7609 [THUPC 2021] 游戏\n\n## 题目描述\n\n小 C 和小 W 两个人打算玩一局双人博弈游戏。\n\n现在小 C 手里有 $n$ 颗相同的石子，小 W 打算把它们分为有顺序的 $m$ 堆，其中第 $i$ 堆石子的数量不能超过 $a_i$，但允许为 $0$。\n\n随后，由小 C 先手，两人轮流进行操作，每次可以选择一堆非空的石子并拿走其中若干个（至少 $1$ 个），无法操作者输。\n\n作为算法竞赛界的老司机，小 C 和小 W 早已对各种游戏的策略摸得门儿清，于是这次他们打算玩点不一样的：他们想要知道，有多少种分石子的方法能使得小 C 有必胜策略。\n\n## 输入格式\n\n第一行，两个正整数 $n, m$（$1 \\le n \\le {10}^{18}$，$1 \\le m \\le 10$）。\n\n第二行，$m$ 个非负整数 $a_i$（$0 \\le a_i \\le {10}^{18}$）。\n\n## 输出格式\n\n一个非负整数，表示方案数对 $998244353$ 取模的结果。\n\n## 输入输出样例 #1\n\n### 输入 #1\n\n```\n6 3\n2 3 4\n```\n\n### 输出 #1\n\n```\n4\n```\n\n## 说明/提示\n\n**【样例解释】**\n\n以下 $4$ 种方案是符合题意的：$(0,2,4)$、$(1,1,4)$、$(2,0,4)$、$(2,2,2)$。\n\n**【题目来源】**\n\n来自 2021 清华大学学生程序设计竞赛暨高校邀请赛（THUPC2021）。\n\n题解等资源可在 [https://github.com/yylidiw/thupc_2/tree/master](https://github.com/yylidiw/thupc_2/tree/master) 查看。\n    '}] Error Model Name ->  gpt-4o
+Retrying... 1/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-8f26097f-3d02-9776-a151-77da2f71d3a1', 'request_id': '8f26097f-3d02-9776-a151-77da2f71d3a1'}
+Retrying... 2/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-068ed136-eb70-99ea-aaef-ea520aac3978', 'request_id': '068ed136-eb70-99ea-aaef-ea520aac3978'}
+Retrying... 3/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-ca1e1d54-e3c8-9c89-9353-12e97c4c249d', 'request_id': 'ca1e1d54-e3c8-9c89-9353-12e97c4c249d'}
+Error occurred: 'NoneType' object has no attribute 'code_name'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 56, in run
+    code_name = config_result.code_name.replace(' ','-').replace('_','-').replace('  ','-')
+                ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'code_name'
+time :  22:08:36
+llm_model_name ->  deepseek-v3.1
+Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-636b645e-7ff6-9bb1-a0b6-cccb72f15cad', 'request_id': '636b645e-7ff6-9bb1-a0b6-cccb72f15cad'}
+Error Messagens ->  [{'role': 'system', 'content': 'C++ 算法文件命名生成器\n任务目标\n根据算法题目描述，生成一个简洁明了的 C++ 文件名。\n命名规则\n- 格式: `problem_description`\n- 字符: 仅使用小写字母、数字和下划线\n- 长度: 10-25 个字符\n- 语义: 能直观反映题目核心内容\n转换示例\n```\n题目: "两数之和" → two_sum.cpp\n题目: "最长公共子序列" → longest_common_subsequence \n题目: "二叉树的最大深度" → binary_tree_max_depth\n题目: "反转链表" → reverse_linked_list\n题目: "合并两个有序数组" → merge_sorted_arrays\n```\n处理原则\n1. 直接使用题目名称（如果用户有给出的话）\n2. 提取题目中的关键名词\n3. 移除冠词和介词（的、和、在等）\n4. 将中文/英文转为英文小写\n5. 用下划线连接单词\n6. 保持文件名简洁易懂\n输出格式\n直接返回文件名字符串，例如：`two_sum`\n输出要求\n必须严格按照以下 JSON 格式返回结果，不得包含任何其他内容：\n\n```json\n{\n  "code_name": "生成的文件名"\n}\n```\n\n格式约束\n- 输出必须是有效的 JSON 格式\n- 只能包含一个字段：`code_name`\n- 不得添加任何解释、注释或额外内容\n- 不得使用 markdown 代码块包装\n\n错误示例\n- 包含解释文字\n- 使用 markdown 格式\n- 添加多余字段\n- JSON 格式错误\n'}, {'role': 'user', 'content': None}] Error Model Name ->  gpt-4o
+Retrying... 1/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-7b9ec8e2-4226-9dbb-83ef-30d5ce3b3998', 'request_id': '7b9ec8e2-4226-9dbb-83ef-30d5ce3b3998'}
+Retrying... 2/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-15f9c577-63e4-9a56-bc33-bc16aaef3c71', 'request_id': '15f9c577-63e4-9a56-bc33-bc16aaef3c71'}
+Retrying... 3/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-5b4f091a-b787-9083-89a9-dd5279f5e433', 'request_id': '5b4f091a-b787-9083-89a9-dd5279f5e433'}
+Error occurred: 'NoneType' object has no attribute 'code_name'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 56, in run
+    code_name = config_result.code_name.replace(' ','-').replace('_','-').replace('  ','-')
+                ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'code_name'
+time :  22:08:38
+llm_model_name ->  deepseek-v3.1
+Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-0b993b5a-9e1e-9260-9446-619858d68392', 'request_id': '0b993b5a-9e1e-9260-9446-619858d68392'}
+Error Messagens ->  [{'role': 'system', 'content': 'C++ 算法文件命名生成器\n任务目标\n根据算法题目描述，生成一个简洁明了的 C++ 文件名。\n命名规则\n- 格式: `problem_description`\n- 字符: 仅使用小写字母、数字和下划线\n- 长度: 10-25 个字符\n- 语义: 能直观反映题目核心内容\n转换示例\n```\n题目: "两数之和" → two_sum.cpp\n题目: "最长公共子序列" → longest_common_subsequence \n题目: "二叉树的最大深度" → binary_tree_max_depth\n题目: "反转链表" → reverse_linked_list\n题目: "合并两个有序数组" → merge_sorted_arrays\n```\n处理原则\n1. 直接使用题目名称（如果用户有给出的话）\n2. 提取题目中的关键名词\n3. 移除冠词和介词（的、和、在等）\n4. 将中文/英文转为英文小写\n5. 用下划线连接单词\n6. 保持文件名简洁易懂\n输出格式\n直接返回文件名字符串，例如：`two_sum`\n输出要求\n必须严格按照以下 JSON 格式返回结果，不得包含任何其他内容：\n\n```json\n{\n  "code_name": "生成的文件名"\n}\n```\n\n格式约束\n- 输出必须是有效的 JSON 格式\n- 只能包含一个字段：`code_name`\n- 不得添加任何解释、注释或额外内容\n- 不得使用 markdown 代码块包装\n\n错误示例\n- 包含解释文字\n- 使用 markdown 格式\n- 添加多余字段\n- JSON 格式错误\n'}, {'role': 'user', 'content': None}] Error Model Name ->  gpt-4o
+Retrying... 1/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-ac57182e-2ce0-925a-81e1-1026379554ee', 'request_id': 'ac57182e-2ce0-925a-81e1-1026379554ee'}
+Retrying... 2/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-e99e972a-d010-9ea1-9384-a45021cb23d9', 'request_id': 'e99e972a-d010-9ea1-9384-a45021cb23d9'}
+Retrying... 3/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-7890ce9a-261b-9a01-bd1e-360c6e9cd178', 'request_id': '7890ce9a-261b-9a01-bd1e-360c6e9cd178'}
+Error occurred: 'NoneType' object has no attribute 'code_name'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 56, in run
+    code_name = config_result.code_name.replace(' ','-').replace('_','-').replace('  ','-')
+                ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'code_name'
+time :  22:08:40
+llm_model_name ->  deepseek-v3.1
+Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-1cdaad00-3356-9873-adc0-3f88633e2a3d', 'request_id': '1cdaad00-3356-9873-adc0-3f88633e2a3d'}
+Error Messagens ->  [{'role': 'system', 'content': 'C++ 算法文件命名生成器\n任务目标\n根据算法题目描述，生成一个简洁明了的 C++ 文件名。\n命名规则\n- 格式: `problem_description`\n- 字符: 仅使用小写字母、数字和下划线\n- 长度: 10-25 个字符\n- 语义: 能直观反映题目核心内容\n转换示例\n```\n题目: "两数之和" → two_sum.cpp\n题目: "最长公共子序列" → longest_common_subsequence \n题目: "二叉树的最大深度" → binary_tree_max_depth\n题目: "反转链表" → reverse_linked_list\n题目: "合并两个有序数组" → merge_sorted_arrays\n```\n处理原则\n1. 直接使用题目名称（如果用户有给出的话）\n2. 提取题目中的关键名词\n3. 移除冠词和介词（的、和、在等）\n4. 将中文/英文转为英文小写\n5. 用下划线连接单词\n6. 保持文件名简洁易懂\n输出格式\n直接返回文件名字符串，例如：`two_sum`\n输出要求\n必须严格按照以下 JSON 格式返回结果，不得包含任何其他内容：\n\n```json\n{\n  "code_name": "生成的文件名"\n}\n```\n\n格式约束\n- 输出必须是有效的 JSON 格式\n- 只能包含一个字段：`code_name`\n- 不得添加任何解释、注释或额外内容\n- 不得使用 markdown 代码块包装\n\n错误示例\n- 包含解释文字\n- 使用 markdown 格式\n- 添加多余字段\n- JSON 格式错误\n'}, {'role': 'user', 'content': None}] Error Model Name ->  gpt-4o
+Retrying... 1/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-b13ccd04-631c-96b3-a6a6-cac254327a66', 'request_id': 'b13ccd04-631c-96b3-a6a6-cac254327a66'}
+Retrying... 2/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-fab18cc3-1def-98be-ac70-2ee00275705a', 'request_id': 'fab18cc3-1def-98be-ac70-2ee00275705a'}
+Retrying... 3/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-f77aeb62-c423-92a9-a4f8-3ba330ee200e', 'request_id': 'f77aeb62-c423-92a9-a4f8-3ba330ee200e'}
+Error occurred: 'NoneType' object has no attribute 'code_name'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 56, in run
+    code_name = config_result.code_name.replace(' ','-').replace('_','-').replace('  ','-')
+                ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'code_name'
+time :  22:08:42
+llm_model_name ->  deepseek-v3.1
+Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-ac3babda-2976-9dca-be57-fd3108cc8a83', 'request_id': 'ac3babda-2976-9dca-be57-fd3108cc8a83'}
+Error Messagens ->  [{'role': 'system', 'content': 'C++ 算法文件命名生成器\n任务目标\n根据算法题目描述，生成一个简洁明了的 C++ 文件名。\n命名规则\n- 格式: `problem_description`\n- 字符: 仅使用小写字母、数字和下划线\n- 长度: 10-25 个字符\n- 语义: 能直观反映题目核心内容\n转换示例\n```\n题目: "两数之和" → two_sum.cpp\n题目: "最长公共子序列" → longest_common_subsequence \n题目: "二叉树的最大深度" → binary_tree_max_depth\n题目: "反转链表" → reverse_linked_list\n题目: "合并两个有序数组" → merge_sorted_arrays\n```\n处理原则\n1. 直接使用题目名称（如果用户有给出的话）\n2. 提取题目中的关键名词\n3. 移除冠词和介词（的、和、在等）\n4. 将中文/英文转为英文小写\n5. 用下划线连接单词\n6. 保持文件名简洁易懂\n输出格式\n直接返回文件名字符串，例如：`two_sum`\n输出要求\n必须严格按照以下 JSON 格式返回结果，不得包含任何其他内容：\n\n```json\n{\n  "code_name": "生成的文件名"\n}\n```\n\n格式约束\n- 输出必须是有效的 JSON 格式\n- 只能包含一个字段：`code_name`\n- 不得添加任何解释、注释或额外内容\n- 不得使用 markdown 代码块包装\n\n错误示例\n- 包含解释文字\n- 使用 markdown 格式\n- 添加多余字段\n- JSON 格式错误\n'}, {'role': 'user', 'content': None}] Error Model Name ->  gpt-4o
+Retrying... 1/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-2823a9b7-d707-90d0-81b8-fd0afd1a1cff', 'request_id': '2823a9b7-d707-90d0-81b8-fd0afd1a1cff'}
+Retrying... 2/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-dd6ace2e-eac5-9641-8e13-d19778700dc2', 'request_id': 'dd6ace2e-eac5-9641-8e13-d19778700dc2'}
+Retrying... 3/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-2404305a-c7d2-9581-98cb-9fc8a9518ab0', 'request_id': '2404305a-c7d2-9581-98cb-9fc8a9518ab0'}
+Error occurred: 'NoneType' object has no attribute 'code_name'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 56, in run
+    code_name = config_result.code_name.replace(' ','-').replace('_','-').replace('  ','-')
+                ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'code_name'
+time :  22:08:44
+llm_model_name ->  deepseek-v3.1
+Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-ceb5f874-8498-980f-b06d-5a24d1782f9e', 'request_id': 'ceb5f874-8498-980f-b06d-5a24d1782f9e'}
+Error Messagens ->  [{'role': 'system', 'content': 'C++ 算法文件命名生成器\n任务目标\n根据算法题目描述，生成一个简洁明了的 C++ 文件名。\n命名规则\n- 格式: `problem_description`\n- 字符: 仅使用小写字母、数字和下划线\n- 长度: 10-25 个字符\n- 语义: 能直观反映题目核心内容\n转换示例\n```\n题目: "两数之和" → two_sum.cpp\n题目: "最长公共子序列" → longest_common_subsequence \n题目: "二叉树的最大深度" → binary_tree_max_depth\n题目: "反转链表" → reverse_linked_list\n题目: "合并两个有序数组" → merge_sorted_arrays\n```\n处理原则\n1. 直接使用题目名称（如果用户有给出的话）\n2. 提取题目中的关键名词\n3. 移除冠词和介词（的、和、在等）\n4. 将中文/英文转为英文小写\n5. 用下划线连接单词\n6. 保持文件名简洁易懂\n输出格式\n直接返回文件名字符串，例如：`two_sum`\n输出要求\n必须严格按照以下 JSON 格式返回结果，不得包含任何其他内容：\n\n```json\n{\n  "code_name": "生成的文件名"\n}\n```\n\n格式约束\n- 输出必须是有效的 JSON 格式\n- 只能包含一个字段：`code_name`\n- 不得添加任何解释、注释或额外内容\n- 不得使用 markdown 代码块包装\n\n错误示例\n- 包含解释文字\n- 使用 markdown 格式\n- 添加多余字段\n- JSON 格式错误\n'}, {'role': 'user', 'content': None}] Error Model Name ->  gpt-4o
+Retrying... 1/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-eaf27121-2f9f-9ccd-b216-07b2e528ca3a', 'request_id': 'eaf27121-2f9f-9ccd-b216-07b2e528ca3a'}
+Retrying... 2/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-1fa0e466-2e68-9020-ac4e-3c264d5cf7e4', 'request_id': '1fa0e466-2e68-9020-ac4e-3c264d5cf7e4'}
+Retrying... 3/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-08e4f194-1da4-9df2-9662-ae7f8fd4e1f6', 'request_id': '08e4f194-1da4-9df2-9662-ae7f8fd4e1f6'}
+Error occurred: 'NoneType' object has no attribute 'code_name'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 56, in run
+    code_name = config_result.code_name.replace(' ','-').replace('_','-').replace('  ','-')
+                ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'code_name'
+time :  22:08:46
+llm_model_name ->  deepseek-v3.1
+Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-92ad1801-3a42-967e-86d1-470a0cde5e11', 'request_id': '92ad1801-3a42-967e-86d1-470a0cde5e11'}
+Error Messagens ->  [{'role': 'system', 'content': 'C++ 算法文件命名生成器\n任务目标\n根据算法题目描述，生成一个简洁明了的 C++ 文件名。\n命名规则\n- 格式: `problem_description`\n- 字符: 仅使用小写字母、数字和下划线\n- 长度: 10-25 个字符\n- 语义: 能直观反映题目核心内容\n转换示例\n```\n题目: "两数之和" → two_sum.cpp\n题目: "最长公共子序列" → longest_common_subsequence \n题目: "二叉树的最大深度" → binary_tree_max_depth\n题目: "反转链表" → reverse_linked_list\n题目: "合并两个有序数组" → merge_sorted_arrays\n```\n处理原则\n1. 直接使用题目名称（如果用户有给出的话）\n2. 提取题目中的关键名词\n3. 移除冠词和介词（的、和、在等）\n4. 将中文/英文转为英文小写\n5. 用下划线连接单词\n6. 保持文件名简洁易懂\n输出格式\n直接返回文件名字符串，例如：`two_sum`\n输出要求\n必须严格按照以下 JSON 格式返回结果，不得包含任何其他内容：\n\n```json\n{\n  "code_name": "生成的文件名"\n}\n```\n\n格式约束\n- 输出必须是有效的 JSON 格式\n- 只能包含一个字段：`code_name`\n- 不得添加任何解释、注释或额外内容\n- 不得使用 markdown 代码块包装\n\n错误示例\n- 包含解释文字\n- 使用 markdown 格式\n- 添加多余字段\n- JSON 格式错误\n'}, {'role': 'user', 'content': None}] Error Model Name ->  gpt-4o
+Retrying... 1/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-dddd2ebe-6592-97d5-81b6-cdf5866df6a3', 'request_id': 'dddd2ebe-6592-97d5-81b6-cdf5866df6a3'}
+Retrying... 2/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-531f5ee8-cf3d-92a2-88c0-cbdb82ad03d3', 'request_id': '531f5ee8-cf3d-92a2-88c0-cbdb82ad03d3'}
+Retrying... 3/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-8b7bf606-ae62-9b95-9635-fc456017ad32', 'request_id': '8b7bf606-ae62-9b95-9635-fc456017ad32'}
+Error occurred: 'NoneType' object has no attribute 'code_name'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 56, in run
+    code_name = config_result.code_name.replace(' ','-').replace('_','-').replace('  ','-')
+                ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'code_name'
+time :  22:08:50
+llm_model_name ->  deepseek-v3.1
+Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-ab38873e-a657-90be-b12e-b7b11cb8b3da', 'request_id': 'ab38873e-a657-90be-b12e-b7b11cb8b3da'}
+Error Messagens ->  [{'role': 'system', 'content': 'C++ 算法文件命名生成器\n任务目标\n根据算法题目描述，生成一个简洁明了的 C++ 文件名。\n命名规则\n- 格式: `problem_description`\n- 字符: 仅使用小写字母、数字和下划线\n- 长度: 10-25 个字符\n- 语义: 能直观反映题目核心内容\n转换示例\n```\n题目: "两数之和" → two_sum.cpp\n题目: "最长公共子序列" → longest_common_subsequence \n题目: "二叉树的最大深度" → binary_tree_max_depth\n题目: "反转链表" → reverse_linked_list\n题目: "合并两个有序数组" → merge_sorted_arrays\n```\n处理原则\n1. 直接使用题目名称（如果用户有给出的话）\n2. 提取题目中的关键名词\n3. 移除冠词和介词（的、和、在等）\n4. 将中文/英文转为英文小写\n5. 用下划线连接单词\n6. 保持文件名简洁易懂\n输出格式\n直接返回文件名字符串，例如：`two_sum`\n输出要求\n必须严格按照以下 JSON 格式返回结果，不得包含任何其他内容：\n\n```json\n{\n  "code_name": "生成的文件名"\n}\n```\n\n格式约束\n- 输出必须是有效的 JSON 格式\n- 只能包含一个字段：`code_name`\n- 不得添加任何解释、注释或额外内容\n- 不得使用 markdown 代码块包装\n\n错误示例\n- 包含解释文字\n- 使用 markdown 格式\n- 添加多余字段\n- JSON 格式错误\n'}, {'role': 'user', 'content': None}] Error Model Name ->  gpt-4o
+Retrying... 1/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-18039faf-60ba-92cb-80f5-521fed0bb1b6', 'request_id': '18039faf-60ba-92cb-80f5-521fed0bb1b6'}
+Retrying... 2/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-93733a99-1b79-9543-8292-a88561a70e8c', 'request_id': '93733a99-1b79-9543-8292-a88561a70e8c'}
+Retrying... 3/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-f685ecba-9111-9b80-8da6-35a8dc77ba2e', 'request_id': 'f685ecba-9111-9b80-8da6-35a8dc77ba2e'}
+Error occurred: 'NoneType' object has no attribute 'code_name'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 56, in run
+    code_name = config_result.code_name.replace(' ','-').replace('_','-').replace('  ','-')
+                ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'code_name'
+time :  22:08:52
+llm_model_name ->  deepseek-v3.1
+Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-e80590bd-674a-967c-8d1c-3a417e655740', 'request_id': 'e80590bd-674a-967c-8d1c-3a417e655740'}
+Error Messagens ->  [{'role': 'system', 'content': 'C++ 算法文件命名生成器\n任务目标\n根据算法题目描述，生成一个简洁明了的 C++ 文件名。\n命名规则\n- 格式: `problem_description`\n- 字符: 仅使用小写字母、数字和下划线\n- 长度: 10-25 个字符\n- 语义: 能直观反映题目核心内容\n转换示例\n```\n题目: "两数之和" → two_sum.cpp\n题目: "最长公共子序列" → longest_common_subsequence \n题目: "二叉树的最大深度" → binary_tree_max_depth\n题目: "反转链表" → reverse_linked_list\n题目: "合并两个有序数组" → merge_sorted_arrays\n```\n处理原则\n1. 直接使用题目名称（如果用户有给出的话）\n2. 提取题目中的关键名词\n3. 移除冠词和介词（的、和、在等）\n4. 将中文/英文转为英文小写\n5. 用下划线连接单词\n6. 保持文件名简洁易懂\n输出格式\n直接返回文件名字符串，例如：`two_sum`\n输出要求\n必须严格按照以下 JSON 格式返回结果，不得包含任何其他内容：\n\n```json\n{\n  "code_name": "生成的文件名"\n}\n```\n\n格式约束\n- 输出必须是有效的 JSON 格式\n- 只能包含一个字段：`code_name`\n- 不得添加任何解释、注释或额外内容\n- 不得使用 markdown 代码块包装\n\n错误示例\n- 包含解释文字\n- 使用 markdown 格式\n- 添加多余字段\n- JSON 格式错误\n'}, {'role': 'user', 'content': None}] Error Model Name ->  gpt-4o
+Retrying... 1/3 - Error: Error code: 400 - {'error': {'code': 'invalid_parameter_error', 'param': None, 'message': '<400> InternalError.Algo.InvalidParameter: The tool call is not supported', 'type': 'invalid_request_error'}, 'id': 'chatcmpl-37aa0733-a8dd-9a28-9d28-38f02b839ffc', 'request_id': '37aa0733-a8dd-9a28-9d28-38f02b839ffc'}

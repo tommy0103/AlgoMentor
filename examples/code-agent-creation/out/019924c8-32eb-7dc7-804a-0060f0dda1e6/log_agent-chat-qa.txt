@@ -1,0 +1,1149 @@
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: disk I/O error
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 357, in run
+    memory = MemoryAgent(config_path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<attrs generated methods mofa.kernel.base.MemoryAgent>", line 28, in __init__
+    self.__attrs_post_init__()
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/kernel/base.py", line 25, in __attrs_post_init__
+    self._create_llm_client()
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/kernel/base.py", line 68, in _create_llm_client
+    self.llm_client = Memory.from_config(config)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mem0/memory/main.py", line 167, in from_config
+    return cls(config)
+           ^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mem0/memory/main.py", line 154, in __init__
+    self._telemetry_vector_store = VectorStoreFactory.create(
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mem0/utils/factory.py", line 184, in create
+    return vector_store_instance(**config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mem0/vector_stores/qdrant.py", line 76, in __init__
+    self.create_col(embedding_model_dims, on_disk)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mem0/vector_stores/qdrant.py", line 95, in create_col
+    self.client.create_collection(
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/qdrant_client/qdrant_client.py", line 2382, in create_collection
+    return self._client.create_collection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/qdrant_client/local/qdrant_local.py", line 1015, in create_collection
+    collection = LocalCollection(
+                 ^^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/qdrant_client/local/local_collection.py", line 149, in __init__
+    self.storage = CollectionPersistence(location, force_disable_check_same_thread)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/qdrant_client/local/persistence.py", line 98, in __init__
+    self._ensure_table()
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/qdrant_client/local/persistence.py", line 105, in _ensure_table
+    cursor.execute("CREATE TABLE IF NOT EXISTS points (id TEXT PRIMARY KEY, point BLOB)")
+sqlite3.OperationalError: disk I/O error
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: 'NoneType' object has no attribute 'values'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 343, in run
+    receive_data = agent.receive_parameters(['query', 'intent_node'])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 165, in receive_parameters
+    is_parameter_data_status = all(value is not None for value in parameter_data.values())
+                                                                  ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'values'
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    intent_node = json.loads(receive_data.get('intent_node'))
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+INFO:agent_chat_qa.main:Algorithm QA Agent started
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-chat-qa/agent_chat_qa/main.py", line 347, in run
+    intent_node = json.loads(receive_data.get('intent_node'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

@@ -1,0 +1,30 @@
+time :  19:42:12
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"longest_increasing_subsequence"}
+{'code_name': 'longest-increasing-subsequence'}
+time :  19:44:46
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"segment_tree_range_multiply_add_sum"}
+{'code_name': 'segment-tree-range-multiply-add-sum'}
+time :  20:08:38
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"minimum_towers_cubes"}
+{'code_name': 'minimum-towers-cubes'}
+time :  20:38:42
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  20:38:46
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  20:38:49
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  20:38:53
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"two_sum"}
+{'code_name': 'two-sum'}
+time :  20:38:57
+llm_model_name ->  deepseek-chat

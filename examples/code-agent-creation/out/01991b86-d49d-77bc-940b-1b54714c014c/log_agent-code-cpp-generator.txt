@@ -1,0 +1,2676 @@
+llm_model_name ->  deepseek-chat
+user_query :  user q: I want to ask about how to deal with the stick  /n agent config:  None
+result :  {'creation_time': '2024-12-20 10:30:00', 'llm_generated_code': '/*\n思考过程:\n1. 样例分析: 这是一个关于木棍切割的问题，需要将一根长度为n的木棍切割成若干段，每段长度可以是1,2,3,...直到n\n2. 问题分析: 这实际上是一个整数划分问题，求将整数n表示为正整数之和的不同方式数\n3. 算法选择: 使用动态规划，dp[i]表示长度为i的木棍的切割方式数\n4. 复杂度: 时间 O(n^2), 空间 O(n)\n5. 关键实现: 对于每个长度i，考虑所有可能的切割长度j(1<=j<=i)，累加dp[i-j]\n*/\n\n#include <iostream>\n#include <vector>\nusing namespace std;\n\nvoid fast_io() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n}\n\nlong long solve() {\n    int n;\n    cin >> n;\n    \n    vector<long long> dp(n + 1, 0);\n    dp[0] = 1; // 长度为0只有1种方式（不切割）\n    \n    // 完全背包问题：每个切割长度可以重复使用\n    for (int i = 1; i <= n; i++) {\n        for (int j = 1; j <= i; j++) {\n            dp[i] += dp[i - j];\n        }\n    }\n    \n    return dp[n];\n}\n\nint main() {\n    fast_io();\n    \n    int t = 1;\n    // cin >> t; // 如果是多组测试数据，取消注释\n    \n    while (t--) {\n        auto result = solve();\n        cout << result << "\\n";\n    }\n    \n    return 0;\n}', 'description': None, 'agent_sample': {'used': False, 'sample_num': 0, 'samples': []}, 'code_name': None}
+Error occurred: 'NoneType' object has no attribute 'values'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 53, in run
+    receive_data = agent.receive_parameters(['query', 'agent_sample'])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 165, in receive_parameters
+    is_parameter_data_status = all(value is not None for value in parameter_data.values())
+                                                                  ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'values'
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    func(*args, **kwargs)
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+    if agent_sample.get('used', True) is False:
+Error occurred: the JSON object must be str, bytes or bytearray, not NoneType
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-code-cpp-generator/agent_code_cpp_generator/main.py", line 56, in run
+    if agent_sample.get('used', True) is False:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):

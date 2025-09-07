@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+</head>
+
+<body>
+    <div class="mermaid">
+        flowchart TB
+  agent-code-cpp-generator["**agent-code-cpp-generator**"]
+  agent-config-cpp-generator["**agent-config-cpp-generator**"]
+  agent-sample-generator["**agent-sample-generator**"]
+  dora-openai-server["**dora-openai-server**"]
+  agent-config-cpp-generator -- config_generator_result as agent_config --> agent-code-cpp-generator
+  agent-sample-generator -- sample_generator_result as agent_sample --> agent-code-cpp-generator
+  dora-openai-server -- v1/chat/completions as query --> agent-code-cpp-generator
+  dora-openai-server -- v1/chat/completions as query --> agent-config-cpp-generator
+  agent-config-cpp-generator -- config_generator_result as agent_config --> agent-sample-generator
+  dora-openai-server -- v1/chat/completions as query --> agent-sample-generator
+  agent-code-cpp-generator -- code_generator_result as v1/chat/completions --> dora-openai-server
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <script>mermaid.initialize({ startOnLoad: true, securityLevel: 'loose', theme: 'base' });
+    </script>
+</body>
+
+</html>

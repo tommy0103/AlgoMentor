@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "agent-sample-generator"
+version = "0.1.1"
+authors = [
+    "Asatsuki Mio",
+]
+description = "A simple agent-sample-generator template"
+license = "MIT License"
+readme = "README.md"
+packages = [{ include = "agent_sample_generator" }]
+
+[tool.poetry.dependencies]
+pyarrow = ">= 5.0.0"
+
+[tool.poetry.scripts]
+agent-sample-generator = "agent_sample_generator.main:main"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"
+

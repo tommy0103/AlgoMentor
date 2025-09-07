@@ -1,0 +1,44 @@
+time :  17:11:39
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"ProjectIdentifierGenerationProtocol"}
+{'code_name': 'ProjectIdentifierGenerationProtocol'}
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 67, in run
+    agent.send_output(agent_output_name='config_generator_result', agent_result=config_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+time :  17:11:43
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"ProjectIdentifierGenerationProtocol"}
+{'code_name': 'ProjectIdentifierGenerationProtocol'}
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 67, in run
+    agent.send_output(agent_output_name='config_generator_result', agent_result=config_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+time :  17:11:47
+llm_model_name ->  deepseek-chat
+config_result :  {"code_name":"ProjectIdentifierGenerationProtocol"}
+{'code_name': 'ProjectIdentifierGenerationProtocol'}
+Error occurred: 'metadata'
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 260, in wrapper
+    func(*args, **kwargs)
+  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-config-cpp-generator/agent_config_cpp_generator/main.py", line 67, in run
+    agent.send_output(agent_output_name='config_generator_result', agent_result=config_result)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/mofa/agent_build/base/base_agent.py", line 181, in send_output
+    self.event['metadata']
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+time :  17:11:51
+llm_model_name ->  deepseek-chat

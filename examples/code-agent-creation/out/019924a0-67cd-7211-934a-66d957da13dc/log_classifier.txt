@@ -1,0 +1,1 @@
+Error initializing MemoryAgent: Storage folder /tmp/qdrant is already accessed by another instance of Qdrant client. If you require concurrent access, use Qdrant server instead.

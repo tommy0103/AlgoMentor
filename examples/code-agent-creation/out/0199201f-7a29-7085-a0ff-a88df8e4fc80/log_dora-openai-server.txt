@@ -1,0 +1,195 @@
+INFO:     Started server process [578218]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8005 (Press CTRL+C to quit)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 401, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/fastapi/applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/applications.py", line 112, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/middleware/errors.py", line 187, in __call__
+    raise exc
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/middleware/errors.py", line 165, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/middleware/cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/routing.py", line 714, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/routing.py", line 734, in app
+    await route.handle(scope, receive, send)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/routing.py", line 288, in handle
+    await self.app(scope, receive, send)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/routing.py", line 76, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/routing.py", line 74, in app
+    await response(scope, receive, send)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/responses.py", line 258, in __call__
+INFO:     127.0.0.1:51294 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-09-07 01:42:53       received streaming data: [
+  "# P6760 [THUPC 2019] 大碗宽面
+
+## 题目描述
+
+Yazid 喜欢吃大碗宽面。现有 $m$ 碗宽面，其中第 $i$ 碗宽面（$1 \le i \le m$）共包含 $n_i$ 根面条，它们的宽度分别为 $A_{i,1},A_{i,2},\cdots,A_{i,n}$。
+
+记 $f(u,v)$ 表示若混合第 $u$ 碗宽面和第 $v$ 碗宽面，将得到的超大碗宽面的第 $\left\lfloor\dfrac{n_u +n_v +1}{2}\right\rfloor$ 小的面条宽度（$\lfloor x \rfloor$ 表示不超过 $x$ 的最大整数）。
+
+Yazid 想求出所有 $f(u,v)$，但为了节省你的输出时间，你只需要对所有 $1 \le u \le m$ 求出：
+
+- $R(u)=\mathop{\rm xor}\limits_{v=1}^{m} {(f(u,v)+u+v)}$（$\rm xor$ 指异或运算，在 C++ 语言中对应 `^` 运算符）。
+
+## 输入格式
+
+第一行一个正整数 $m$，表示宽面碗数。
+
+接下来 $m$ 行，每行若干个用单个空格隔开的整数描述一碗宽面：这部分的第 $i$ 行的第一个正整数为 $n_i$，表示第 $i$ 碗宽面包含的面条数；接下来 $n_i$ 个非负整数 $A_{i,j}$ 描述各面条的宽度。
+
+## 输出格式
+
+输出 $n$ 行，每行一个整数，其中第 $i$ 行的整数为 $R(i)$。
+
+## 输入输出样例 #1
+
+### 输入 #1
+
+```
+3
+3 1 2 3
+3 3 4 5
+2 4 2
+```
+
+### 输出 #1
+
+```
+4
+7
+7
+```
+
+## 说明/提示
+
+#### 样例说明
+
+对于样例 $1$：
+
+- $\def\x{\operatorname{xor}} R(1) = {(f(1,1)+2)}\x{(f(1,2)+3)}\x{(f(1,3)+4)} = 4\x6\x6 = 4$
+- $\def\x{\operatorname{xor}} R(2) = {(f(2,1)+3)}\x{(f(2,2)+4)}\x{(f(2,3)+5)} = 6\x8\x9 = 7$
+- $\def\x{\operatorname{xor}} R(3) = {(f(3,1)+4)}\x{(f(3,2)+5)}\x{(f(3,3)+6)} = 6\x9\x8 = 7$
+
+#### 数据规模与约定
+
+对于 $100\%$ 的数据，$m \le 10^4$，$n_i \le 500$，$0 \le A_{i,j} \le 10^9$。
+
+#### 说明
+
+来自 THUPC（THU Programming Contest，清华大学程序设计竞赛）2019。
+
+题解等资源可在 https://github.com/wangyurzee7/THUPC2019 查看。"
+]
+流式发送完毕
+    await self.stream_response(send)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/responses.py", line 246, in stream_response
+    async for chunk in self.body_iterator:
+  File "/home/tomiya/Mofa-Agent/MyMyMy/node-hub/dora-openai-server/dora_openai_server/main.py", line 101, in stream_chat_completion
+    if event["type"] == "INPUT" and event["id"] == "v1/chat/completions":
+       ~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+ERROR:    Traceback (most recent call last):
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/MyMyMy/node-hub/dora-openai-server/dora_openai_server/main.py", line 295, in run_fastapi
+    if event["type"] == "STOP":
+       ~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/starlette/routing.py", line 699, in lifespan
+    await receive()
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/uvicorn/lifespan/on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/queues.py", line 158, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/bin/dora-openai-server", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/tomiya/Mofa-Agent/MyMyMy/node-hub/dora-openai-server/dora_openai_server/main.py", line 302, in main
+    asyncio.run(run_fastapi())
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/MyMyMy/node-hub/dora-openai-server/dora_openai_server/main.py", line 295, in run_fastapi
+    if event["type"] == "STOP":
+       ~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+_GatheringFuture exception was never retrieved
+future: <_GatheringFuture finished exception=CancelledError()>
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/bin/dora-openai-server", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/tomiya/Mofa-Agent/MyMyMy/node-hub/dora-openai-server/dora_openai_server/main.py", line 302, in main
+    asyncio.run(run_fastapi())
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/tomiya/Mofa-Agent/MyMyMy/node-hub/dora-openai-server/dora_openai_server/main.py", line 295, in run_fastapi
+    if event["type"] == "STOP":
+       ^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+    await self._serve(sockets)
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/uvicorn/server.py", line 87, in _serve
+    await self.main_loop()
+  File "/home/tomiya/Mofa-Agent/venv-clean/lib/python3.12/site-packages/uvicorn/server.py", line 228, in main_loop
+    await asyncio.sleep(0.1)
+  File "/usr/lib/python3.12/asyncio/tasks.py", line 665, in sleep
+    return await future
+           ^^^^^^^^^^^^
+asyncio.exceptions.CancelledError

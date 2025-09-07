@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "agent-code-run"
+version = "0.1.1"
+authors = [
+    "Asatsuki Mio",
+]
+description = "A simple agent-code-run template"
+license = "MIT License"
+readme = "README.md"
+packages = [{ include = "agent_code_run" }]
+
+[tool.poetry.dependencies]
+pyarrow = ">= 5.0.0"
+
+[tool.poetry.scripts]
+agent-code-run = "agent_code_run.main:main"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"
+

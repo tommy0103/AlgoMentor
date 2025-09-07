@@ -1,6 +1,0 @@
-INFO:agent_chat_qa.main:Algorithm QA Agent started
-INFO:mem0.vector_stores.qdrant:Inserting 1 vectors into collection mem0migrations
-INFO:httpx:HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 404 Not Found"
-WARNING:agent_chat_qa.main:Failed to search memories: Error code: 404 - {'error': {'message': 'The model `text-embedding-3-small` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}, 'request_id': '2a1b9882-a5d8-49be-96ed-d25aaa385116'}
-ERROR:agent_chat_qa.main:Error processing question: 'NoneType' object is not subscriptable
-INFO:agent_chat_qa.main:Algorithm QA Agent started

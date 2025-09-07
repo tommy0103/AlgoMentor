@@ -1,7 +1,0 @@
-Traceback (most recent call last):
-  File "/home/tomiya/Mofa-Agent/venv-clean/bin/agent-sample-generator", line 5, in <module>
-    from agent_sample_generator.main import main
-  File "/home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-sample-generator/agent_sample_generator/main.py", line 64
-    config_data = agent.receive_parameters(['agent_config'], timeout=30S)
-                                                                      ^
-SyntaxError: invalid decimal literal

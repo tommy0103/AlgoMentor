@@ -1,3 +1,0 @@
-agent_config_path :  /home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-sample-generator/agent_sample_generator/configs/agent.yml
-⚠️  Category is not 'code-generator'. Exiting early.
-agent_config_path :  /home/tomiya/Mofa-Agent/MyMyMy/agent-hub/agent-sample-generator/agent_sample_generator/configs/agent.yml

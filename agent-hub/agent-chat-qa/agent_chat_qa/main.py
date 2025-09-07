@@ -228,6 +228,33 @@ class AlgorithmQA:
         Returns:
             QAResponse: 包含答案、置信度和来源的响应对象
         """
+
+        def generate_qa_response(user_query: str, env_file_path: str, response_model: Any) -> Any:
+            """使用mofa的structor_llm生成回答"""
+            sys_prompt = self.agent_config.get('agent', {}).get('prompt', '')
+            
+            # 格式化系统提示词
+            formatted_prompt = sys_prompt.format(user_query=user_query)
+            
+            messages = [
+                {
+                    "role": "system",
+                    "content": formatted_prompt
+                },
+                {
+                    "role": "user", 
+                    "content": user_query
+                }
+            ]
+            
+            response = structor_llm(
+                env_file=env_file_path, 
+                messages=messages, 
+                prompt=user_query,
+                response_model=response_model
+            )
+            return response
+
         if not query or not query.strip():
             return QAResponse(
                 answer="请提供一个具体的算法问题。",
@@ -238,33 +265,36 @@ class AlgorithmQA:
         query = query.strip()
         
         # 第一层：FAQ快速匹配
-        faq_result = self._match_faq(query)
-        if faq_result[1] >= 0.8:  # 高置信度FAQ匹配
-            return QAResponse(
-                answer=faq_result[0],
-                confidence=faq_result[1],
-                source="faq"
-            )
+        # faq_result = self._match_faq(query)
+        # if faq_result[1] >= 0.8:  # 高置信度FAQ匹配
+        #     return QAResponse(
+        #         answer=faq_result[0],
+        #         confidence=faq_result[1],
+        #         source="faq"
+        #     )
         
         # 第二层：LLM智能分析（结合记忆）
         try:
-            # 准备记忆上下文
-            memory_context = ""
-            if memories:
-                memory_texts = []
-                for mem in memories:
-                    if isinstance(mem, dict) and 'memory' in mem:
-                        memory_texts.append(mem['memory'])
-                    elif isinstance(mem, str):
-                        memory_texts.append(mem)
-                    elif hasattr(mem, 'content'):
-                        memory_texts.append(str(mem.content))
+            # # 准备记忆上下文
+            # memory_context = ""
+            # if memories:
+            #     memory_texts = []
+            #     for mem in memories:
+            #         if isinstance(mem, dict) and 'memory' in mem:
+            #             memory_texts.append(mem['memory'])
+            #         elif isinstance(mem, str):
+            #             memory_texts.append(mem)
+            #         elif hasattr(mem, 'content'):
+            #             memory_texts.append(str(mem.content))
                 
-                if memory_texts:
-                    memory_context = f"\n\n相关历史对话:\n" + "\n".join(memory_texts[:3])
+            #     if memory_texts:
+            #         memory_context = f"\n\n相关历史对话:\n" + "\n".join(memory_texts[:3])
             
             # 增强的用户查询
-            enhanced_query = query + memory_context
+
+            env_file_path = os.path.join(self.config_dir, '.env.secret')
+            # enhanced_query = query + memory_context
+            enhanced_query = query
             
             # 调用LLM生成回答
             result = generate_qa_response(
@@ -353,9 +383,9 @@ def run(agent: MofaAgent):
         agent.send_output(agent_output_name='qa_result', agent_result={'used': False})
         return
 
-    config_path = 'llm_config.yaml'
-    memory = MemoryAgent(config_path)
-    logger.debug("MemoryAgent initialized")
+    # config_path = 'llm_config.yaml'
+    # memory = MemoryAgent(config_path)
+    # logger.debug("MemoryAgent initialized")
 
     # 检查查询是否为空
     if not user_query:
@@ -374,22 +404,22 @@ def run(agent: MofaAgent):
     try:
         # 查询相关记忆
         relevant_memories = []
-        if memory is not None:
-            try:
-                user_id = os.getenv('MEMORY_ID', 'mofa-memory-user')
-                relevant_memories = memory.search(query=user_query, user_id=user_id, limit=5)
-                logger.info(f"Found {len(relevant_memories)} relevant memories for query")
-            except Exception as e:
-                logger.warning(f"Failed to search memories: {e}")
+        # if memory is not None:
+        #     try:
+        #         user_id = os.getenv('MEMORY_ID', 'mofa-memory-user')
+        #         relevant_memories = memory.search(query=user_query, user_id=user_id, limit=5)
+        #         logger.info(f"Found {len(relevant_memories)} relevant memories for query")
+        #     except Exception as e:
+        #         logger.warning(f"Failed to search memories: {e}")
         
         # 使用记忆增强的问答
-        qa_response = qa_system.answer_question_with_memory(user_query, relevant_memories)
+        qa_response = qa_system.answer_question(user_query)
         question_type = qa_system.classify_question_type(user_query)
         
         # 记录处理结果
         timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-        logger.info(f"[{timestamp}] Answered question: '{user_query[:50]}...' "
-                  f"(source: {qa_response.source}, confidence: {qa_response.confidence:.2f})")
+        # logger.info(f"[{timestamp}] Answered question: '{user_query[:50]}...' "
+        #           f"(source: {qa_response.source}, confidence: {qa_response.confidence:.2f})")
         
         # 准备输出数据
         result = {

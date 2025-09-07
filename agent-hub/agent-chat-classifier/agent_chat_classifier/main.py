@@ -201,7 +201,7 @@ class ChatClassifier:
 
 
 @run_agent
-def run(agent: MofaAgent, memory):
+def run(agent: MofaAgent):
     """
     主运行函数 - 使用MofaAgent框架
     """
@@ -209,14 +209,14 @@ def run(agent: MofaAgent, memory):
     classifier = ChatClassifier(agent_config_dir_path)
     
     # 初始化记忆系统
-    try:
-        load_dotenv()
-        config_path = 'llm_config.yaml'
-        memory = MemoryAgent(config_path)
-        logger.info("Memory system initialized successfully")
-    except Exception as e:
-        logger.warning(f"Failed to initialize memory system: {e}")
-        memory = None
+    # try:
+    #     load_dotenv()
+    #     config_path = 'llm_config.yaml'
+    #     memory = MemoryAgent(config_path)
+    #     logger.info("Memory system initialized successfully")
+    # except Exception as e:
+    #     logger.warning(f"Failed to initialize memory system: {e}")
+    #     memory = None
     
     logger.info("Chat Classifier Agent started")
     
@@ -276,14 +276,14 @@ def run(agent: MofaAgent, memory):
     #     logger.warning(f"Unknown category {category}, defaulted to qa_output")
     
     # 存储对话记忆
-    if memory is not None:
-        try:
-            user_id = os.getenv('MEMORY_ID', 'mofa-memory-user')
-            messages = [{'role': 'user', 'content': user_query}]
-            memory.add_messages(messages=messages, user_id=user_id)
-            logger.info(f"Stored conversation memory for user: {user_id}")
-        except Exception as e:
-            logger.warning(f"Failed to store memory: {e}")
+    # if memory is not None:
+    #     try:
+    #         user_id = os.getenv('MEMORY_ID', 'mofa-memory-user')
+    #         messages = [{'role': 'user', 'content': user_query}]
+    #         memory.add_messages(messages=messages, user_id=user_id)
+    #         logger.info(f"Stored conversation memory for user: {user_id}")
+    #     except Exception as e:
+    #         logger.warning(f"Failed to store memory: {e}")
     
     agent.send_output(agent_output_name='intent_node', agent_result=output_data)
     
@@ -298,8 +298,8 @@ def main():
 
     try:
         agent = MofaAgent(agent_name='agent-chat-classifier')
-        memory = MemoryAgent(config_path)
-        run(agent, memory=memory)
+        # memory = MemoryAgent(config_path)
+        run(agent)
     except Exception as e:
         print(f'Error initializing MemoryAgent: {e}')
 
